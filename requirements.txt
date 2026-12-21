@@ -1,0 +1,10 @@
+apache-airflow-providers-postgres
+apache-airflow-providers-apache-spark
+apache-airflow-providers-amazon
+pandas
+numpy
+pyarrow
+sqlalchemy
+psycopg2-binary
+python-dotenv
+requests
